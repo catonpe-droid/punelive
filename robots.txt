@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /punelive/admin/
+Sitemap: https://catonpe-droid.github.io/punelive/sitemap.xml
