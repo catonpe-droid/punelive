@@ -353,3 +353,6 @@ a:focus-visible,button:focus-visible{outline:3px solid #f14949;outline-offset:3p
  .ticker-group .ticker-item{font-size:14px}
  .ticker-group{gap:18px;padding-right:18px}
 }
+
+/* Pune Live district and footer refinements */
+.dt-footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}.dt-footer-connect a{display:inline-block;margin:7px 6px 0 0}.dt-footer-bottom{display:flex;justify-content:space-between;border-top:1px solid #ffffff33;margin-top:18px;padding:12px 0;font-size:13px}.district-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.district-grid a{white-space:normal}.live-section>p{padding:16px;text-align:center}.nav-inner{overflow-x:auto!important}.nav-inner.expanded{flex-wrap:wrap;white-space:normal}.nav-inner a:first-child{flex:0 0 auto}.header-tools .tool-live{display:inline-block!important}.article-main{overflow-wrap:anywhere}@media(max-width:600px){.district-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.dt-footer-grid{grid-template-columns:1fr;gap:8px}.dt-footer-bottom{display:grid;gap:6px}.search-inner label{display:none}.section-heading h2{white-space:normal}}
