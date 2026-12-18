@@ -75,7 +75,7 @@ const ROOT='/punelive/';
   const p=latestCategory[0];
   $('heroGrid').innerHTML=p?'<a class="lead-card" href="'+storyUrl(p)+'">'+cover(p)+'<h2>'+esc(p.title)+'</h2>'+info(p)+'</a>':'<div class="front-empty"><span>पुणे लाईव्ह</span><h2>जिल्ह्याच्या ताज्या बातम्या</h2><p>‘ताज्या बातम्या’ कॅटेगरीतील बातमी प्रकाशित झाल्यावर येथे दिसेल.</p><a href="'+ROOT+'admin/">बातमी प्रसिद्ध करा →</a></div>';
   $('headlineBrief').innerHTML=latestCategory.slice(1,5).map(x=>'<a class="brief-card" href="'+storyUrl(x)+'"><h3>'+esc(x.title)+'</h3>'+cover(x)+'</a>').join('')||'<div class="brief-empty">‘ताज्या बातम्या’ कॅटेगरीतील इतर बातम्या येथे दिसतील.</div>';
-  const specialStories=categoryStories(list,'विशेष बातम्या').filter(x=>!latestCategory.slice(0,5).includes(x)).slice(0,3);
+  const specialStories=categoryStories(list,'विशेष बातम्या').slice(0,3);
   $('specialList').innerHTML=specialStories.map(x=>'<a class="special-card" href="'+storyUrl(x)+'"><div class="special-story-copy"><span class="tag">'+esc(x.category||'विशेष')+'</span><h3>'+esc(x.title)+'</h3></div>'+cover(x)+'</a>').join('')||'<div class="brief-empty">विशेष बातम्या येथे प्रसिद्ध होतील.</div>';
   const frontSlugs=new Set([...latestCategory.slice(0,5),...specialStories].map(x=>x.slug));
   $('latestGrid').innerHTML=list.filter(x=>!frontSlugs.has(x.slug)).slice(0,6).map(card).join('')||'<div class="empty-results">Admin मधून बातम्या प्रकाशित झाल्यावर येथे दिसतील.</div>';
@@ -215,7 +215,7 @@ function videoPlayer(id){
  }
  function render(){
   const list=visible(),params=new URLSearchParams(location.search);
-  let slug=(params.has('q')||params.has('category')||params.has('taluka')?'':document.documentElement.dataset.story)||params.get('article')||'';
+  let slug=params.get('article')||'';
   if(!slug&&!params.has('q')&&!params.has('category')&&!params.has('taluka')){const m=location.pathname.match(/\/batmi\/([a-z0-9_-]+)\/?/i);if(m)slug=m[1]}
   // Taluka navigation is an exact editorial category, never a full-text search.
   const taluka=params.get('taluka')||'';
