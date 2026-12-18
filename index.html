@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="mr" data-story="">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>पुणे लाईव्ह | जिल्ह्याचा आवाज... जनतेची बातमी!</title>
+<meta name="description" content="पुणे जिल्ह्यातील ताज्या बातम्या, राजकारण, शेती, विकास, शिक्षण, नोकरी, पर्यटन, क्रीडा आणि संपादकीय.">
+<meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#fff">
+<meta property="og:type" content="website"><meta property="og:title" content="पुणे लाईव्ह | जिल्ह्याचा आवाज"><meta property="og:description" content="पुणे जिल्ह्याच्या बातम्या एका ठिकाणी"><meta property="og:image" content="https://catonpe-droid.github.io/punelive/assets/logo.svg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/punelive/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/punelive/assets/site.css?v=18">
+
+</head>
+<body>
+<div class="langbar"><div class="site-container lang-inner"><span>हिंदी &nbsp; मराठी &nbsp; English &nbsp; पुणे &nbsp; पश्चिम महाराष्ट्र &nbsp; महाराष्ट्र</span><span id="todayDate"></span></div></div>
+<header class="header"><div class="site-container header-in">
+<a class="brand" href="/punelive/" title="पुणे लाईव्ह"><img src="/punelive/assets/logo.svg" alt="पुणे लाईव्ह — जिल्ह्याचा आवाज... जनतेची बातमी!" onerror="this.onerror=null;this.src='/punelive/assets/logo.svg'"></a>
+<div class="header-tools"><a href="/punelive/?category=latest-news"><b class="fast-icon">❯❯</b> NEWS BRIEF</a><button id="searchToggle" type="button" aria-label="बातमी शोधा">⌕</button><button id="menuToggle" type="button" aria-label="मेनू उघडा" aria-expanded="false">☰</button></div>
+</div></header>
+<nav class="nav" aria-label="बातमी विभाग"><div class="site-container nav-inner" id="navLinks"></div></nav>
+<div class="search-panel" id="searchPanel" hidden><div class="site-container search-inner"><label for="searchInput">बातमी शोधा</label><input id="searchInput" type="search" placeholder="बातमी, विभाग, तालुका, लेखक शोधा"><button id="searchClear" type="button">पुसा</button></div></div>
+<div class="topics"><div class="site-container topics-in"><a href="?taluka=pune">पुणे शहर</a><a href="?taluka=pcmc">पिंपरी-चिंचवड</a><a href="?taluka=haveli">हवेली</a><a href="?taluka=maval">मावळ</a><a href="?taluka=mulshi">मुळशी</a><a href="?taluka=junnar">जुन्नर</a><a href="?taluka=khed">खेड</a><a href="?taluka=ambegaon">आंबेगाव</a><a href="?taluka=shirur">शिरूर</a><a href="?taluka=daund">दौंड</a><a href="?taluka=purandar">पुरंदर</a><a href="?taluka=bhor">भोर</a><a href="?taluka=rajgad">राजगड</a><a href="?taluka=baramati">बारामती</a><a href="?taluka=indapur">इंदापूर</a></div></div>
+<div class="site-container ticker-container"><div class="breaking-news" aria-label="Breaking News"><strong class="ticker-label">BREAKING NEWS</strong><div class="ticker-window"><div id="tickerNews" class="ticker-text">जिल्ह्याचा आवाज... जनतेची बातमी!</div></div></div></div>
+<main class="site-container" id="main">
+<div id="breadcrumb" class="breadcrumb" hidden></div>
+<div id="homeSections">
+
+<section class="top-news-section"><div class="section-heading"><h1>ताज्या बातम्या</h1><span></span></div>
+<div class="top-news-layout">
+<div class="front-lead" id="heroGrid"><div class="front-empty"><span>पुणे लाईव्ह</span><h2>जिल्ह्यातील ताज्या बातम्या</h2><p>संपादकीय Admin मधून बातमी प्रकाशित केल्यावर येथे दिसेल.</p></div></div>
+<div class="front-brief" id="headlineBrief"><div class="brief-empty">मुख्य मथळे येथे दिसतील.</div></div>
+<section class="live-section"><div class="live-heading">LIVE TV</div><p>पुणे लाईव्ह व्हिडिओ लवकरच.</p></section>
+<aside class="front-right"><div class="section-heading mini"><h2>विशेष बातम्या</h2><span></span><a class="section-more-link" href="/punelive/?category=featured-news">View More →</a></div><div id="specialList"></div></aside>
+</div></section>
+<div class="lower-news"><section class="primary-feed"><div class="section-heading"><h2>पुणे ठळक बातम्या</h2><span></span><a href="/punelive/?category=pune-highlights">सर्व बातम्या →</a></div><div class="latest-grid" id="latestGrid"></div></section><aside class="district-aside"><div class="section-heading"><h2>आपला जिल्हा</h2><span></span></div><div class="district-grid" id="districtGrid"></div></aside></div>
+<section class="category-section"><div class="section-heading"><h2>विभागवार बातम्या</h2><span></span></div><div class="category-band" id="categoryBand"></div></section>
+</div>
+<section id="listingSections" hidden><div class="section-heading listing-heading"><h1 id="listingHeading">ताज्या बातम्या</h1><span></span></div><div class="listing-layout"><div class="latest-grid" id="listingGrid"></div><aside class="category-menu"><h2>बातमी विभाग</h2><div id="listingLinks"></div></aside></div></section>
+<section id="articleSection" hidden><div id="articleMount"></div></section>
+</main>
+<footer class="footer dt-footer-clean"><div class="site-container dt-footer-grid">
+<div class="dt-footer-brand"><a class="footer-logo" href="/punelive/" aria-label="पुणे लाईव्ह मुख्यपृष्ठ"><img src="/punelive/assets/logo.svg" alt="पुणे लाईव्ह" loading="lazy" onerror="this.onerror=null;this.src='/punelive/assets/logo.svg'"></a><p>बातमी जिल्ह्याची, नजर जगाची!</p></div>
+
+<div class="dt-footer-connect"><h3>आमच्याशी जोडले रहा</h3></div></div>
+<div class="site-container dt-footer-bottom"><span>© <span id="footerYear">2026</span> Pune Live | सर्व हक्क राखीव.</span><span>स्वतंत्र मराठी डिजिटल न्यूज पोर्टल</span></div></footer>
+<script src="assets/site.js" defer></script>
+</body></html>
