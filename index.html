@@ -15,6 +15,9 @@
 <style>
 body{background:#f5f5f5;color:#181818}.header{background:#fff;border-bottom:1px solid #ddd}.header-in{min-height:94px}.nav{background:#b50918!important;color:white}.nav a{color:white!important}.topics{background:#fff;border-bottom:1px solid #ddd}.section-heading h1,.section-heading h2{border-left:5px solid #c81020;padding-left:10px}.section-heading span{background:#c81020!important}.top-news-layout,.lower-news{gap:18px}.front-lead,.front-brief,.front-right,.live-section,.primary-feed,.district-aside,.category-section{background:#fff;border:1px solid #e3e3e3;padding:12px;min-width:0}.ticker-label{background:#c81020!important;color:white}.latest-grid img,.front-lead img{object-fit:cover}.footer{border-top:4px solid #b50918}.header-tools button:focus-visible,a:focus-visible{outline:3px solid #e7a900;outline-offset:3px}@media(max-width:640px){.header-in{min-height:68px}.top-news-layout,.lower-news{gap:10px}.front-lead,.front-brief,.front-right,.live-section,.primary-feed,.district-aside,.category-section{padding:8px}}
 </style>
+<style>
+#homeSections{display:grid;grid-template-columns:minmax(0, 2.3fr) minmax(250px,1fr);gap:20px}#homeSections[hidden]{display:none!important}.top-news-section,.category-section{grid-column:1}.lower-news{display:contents}.primary-feed{grid-column:1;grid-row:3}.district-aside{grid-column:2;grid-row:2/4}.top-news-layout{display:grid!important;grid-template-columns:1.2fr 1fr!important}.front-right,.live-section{grid-column:auto!important}.front-lead,.front-brief,.front-right,.live-section{padding:8px;border:0}.category-band{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}.section-heading{border-bottom:2px solid #b50918}.section-heading h1,.section-heading h2{border:0;padding:4px 12px;background:#b50918;color:#fff;margin:0;font-size:20px}.primary-feed .latest-grid{display:flex!important;flex-direction:column;gap:12px}.primary-feed .news-card{display:grid!important;grid-template-columns:190px 1fr;column-gap:16px;border-bottom:1px solid #ddd;padding:10px 0}.primary-feed .news-card .thumb{grid-row:1/6}.primary-feed .news-card h3{font-size:22px}.reference-sidebar{grid-column:2;grid-row:1;background:white;padding:14px;border:1px solid #ddd}.reference-sidebar h2{font-size:19px;border-bottom:2px solid #b50918;padding-bottom:6px}.reference-sidebar a{display:block;padding:8px 0;border-bottom:1px solid #eee}.nav-home-icon{stroke:white!important}@media(max-width:800px){#homeSections{display:block}.reference-sidebar{margin:15px 0}.top-news-layout{grid-template-columns:1fr!important}.category-band{grid-template-columns:1fr!important}.primary-feed .news-card{grid-template-columns:110px 1fr}.primary-feed .news-card h3{font-size:18px}.district-aside{margin-top:15px}}
+</style>
 </head>
 <body>
 <div class="langbar"><div class="site-container lang-inner"><span>हिंदी &nbsp; मराठी &nbsp; English &nbsp; पुणे &nbsp; पश्चिम महाराष्ट्र &nbsp; महाराष्ट्र</span><span id="todayDate"></span></div></div>
@@ -28,16 +31,16 @@ body{background:#f5f5f5;color:#181818}.header{background:#fff;border-bottom:1px 
 <div class="site-container ticker-container"><div class="breaking-news" aria-label="Breaking News"><strong class="ticker-label">BREAKING NEWS</strong><div class="ticker-window"><div id="tickerNews" class="ticker-text">जिल्ह्याचा आवाज... जनतेची बातमी!</div></div></div></div>
 <main class="site-container" id="main">
 <div id="breadcrumb" class="breadcrumb" hidden></div>
-<div id="homeSections">
+<div id="homeSections"><aside class="reference-sidebar"><h2>आज दिनांक</h2><p id="sidebarDate"></p><h2>पुणे विशेष</h2><a href="?taluka=pune">पुणे शहर</a><a href="?category=district">पुणे जिल्हा</a><a href="?taluka=pcmc">पिंपरी चिंचवड</a><h2>इतर बातम्या</h2><a href="?category=crime">क्राईम</a><a href="?category=politics">राजकारण</a><a href="?category=latest-news">सर्व ताज्या बातम्या</a></aside>
 
-<section class="top-news-section"><div class="section-heading"><h1>ताज्या बातम्या</h1><span></span></div>
+<section class="top-news-section"><div class="section-heading"><h1>मुख्य बातमी</h1><span></span></div>
 <div class="top-news-layout">
 <div class="front-lead" id="heroGrid"><div class="front-empty"><span>पुणे लाईव्ह</span><h2>जिल्ह्यातील ताज्या बातम्या</h2><p>संपादकीय Admin मधून बातमी प्रकाशित केल्यावर येथे दिसेल.</p></div></div>
 <div class="front-brief" id="headlineBrief"><div class="brief-empty">मुख्य मथळे येथे दिसतील.</div></div>
 <section class="live-section"><div class="live-heading">LIVE TV</div><p>पुणे लाईव्ह व्हिडिओ लवकरच.</p></section>
 <aside class="front-right"><div class="section-heading mini"><h2>विशेष बातम्या</h2><span></span><a class="section-more-link" href="/punelive/?category=featured-news">View More →</a></div><div id="specialList"></div></aside>
 </div></section>
-<div class="lower-news"><section class="primary-feed"><div class="section-heading"><h2>पुणे ठळक बातम्या</h2><span></span><a href="/punelive/?category=pune-highlights">सर्व बातम्या →</a></div><div class="latest-grid" id="latestGrid"></div></section><aside class="district-aside"><div class="section-heading"><h2>आपला जिल्हा</h2><span></span></div><div class="district-grid" id="districtGrid"></div></aside></div>
+<div class="lower-news"><section class="primary-feed"><div class="section-heading"><h2>Recent Posts / ताज्या बातम्या</h2><span></span><a href="/punelive/?category=pune-highlights">सर्व बातम्या →</a></div><div class="latest-grid" id="latestGrid"></div></section><aside class="district-aside"><div class="section-heading"><h2>आपला जिल्हा</h2><span></span></div><div class="district-grid" id="districtGrid"></div></aside></div>
 <section class="category-section"><div class="section-heading"><h2>विभागवार बातम्या</h2><span></span></div><div class="category-band" id="categoryBand"></div></section>
 </div>
 <section id="listingSections" hidden><div class="section-heading listing-heading"><h1 id="listingHeading">ताज्या बातम्या</h1><span></span></div><div class="listing-layout"><div class="latest-grid" id="listingGrid"></div><aside class="category-menu"><h2>बातमी विभाग</h2><div id="listingLinks"></div></aside></div></section>
@@ -49,4 +52,4 @@ body{background:#f5f5f5;color:#181818}.header{background:#fff;border-bottom:1px 
 <nav class="dt-footer-connect"><h3>माहिती व धोरणे</h3><a href="/punelive/about/">आमच्याबद्दल व संपर्क</a> · <a href="/punelive/privacy/">गोपनीयता धोरण</a> · <a href="/punelive/editorial/">संपादकीय धोरण</a> · <a href="/punelive/terms/">अटी व शर्ती</a></nav></div>
 <div class="site-container dt-footer-bottom"><span>© <span id="footerYear">2026</span> Pune Live | सर्व हक्क राखीव.</span><span>स्वतंत्र मराठी डिजिटल न्यूज पोर्टल</span></div></footer>
 <script src="/punelive/assets/site.js?v=2" defer></script>
-</body></html>
+<script>document.getElementById("sidebarDate").textContent=new Intl.DateTimeFormat("mr-IN",{dateStyle:"full",timeZone:"Asia/Kolkata"}).format(new Date());</script></body></html>
